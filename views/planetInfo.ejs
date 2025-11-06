@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <%- include("partial/head.ejs") %>
+</head>
+
+<body>
+
+    <%- include("partial/nav.ejs") %>
+        <h2>
+            <%=planet_name%>
+        </h2>
+
+        <%=planetInfo.description%>
+
+        <%=planetInfo.def%>
+        
+
+
+
+            <br>
+            <img src="<%=planetInfo.image %>" width="300">
+
+
+</body>
+
+</html>
